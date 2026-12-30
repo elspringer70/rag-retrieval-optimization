@@ -1,5 +1,0 @@
-configuration,emails_per_search,max_searches,correct,total,direct_correct,direct_total,multihop_correct,multihop_total,correct_with_reference_overlap,abstained,wrong_nonempty,logical_calls,paid_calls,estimated_input_tokens,estimated_output_tokens,incremental_ledger_usd,estimated_uncached_usd_per_million_questions
-A,10,1,12,25,12,12,0,13,12,13,0,25,25,147702,395,0.0203,598.71
-B,10,3,24,25,12,12,12,13,24,1,0,39,0,280350,1177,0,1144.94
-C,5,3,25,25,12,12,13,13,25,0,0,39,39,101721,1149,0.0147,429.86
-D,3,3,24,25,12,12,12,13,24,1,0,43,43,57980,1164,0.0085,255.20
